@@ -6,6 +6,24 @@ A full-stack task management application with JWT authentication, MongoDB Atlas 
 
 TaskFlow AI helps users organize, prioritize, and track tasks efficiently. It supports task CRUD operations, dashboard statistics, filters, and AI-assisted generation of task descriptions and actionable subtasks.
 
+## Live Demo
+
+- **Frontend (Vercel):** https://taskflow-ai-chi-three.vercel.app
+- **Backend API (Render):** https://taskflow-ai-5fko.onrender.com
+
+> *Note: The backend is hosted on Render's free tier, so the very first login or request after 15 minutes of inactivity may take ~50 seconds to wake up.*
+
+## Screenshots
+
+### Login & Registration
+![Login Page](login.png)
+
+### Dashboard & Task Filters
+![Dashboard](Dashboard.png)
+
+### AI Task Breakdown
+![AI Assist](AI-assist.png)
+
 ## Features
 
 - **Authentication:** Secure registration and login using bcryptjs and JWT (7-day sessions).
